@@ -1,0 +1,23 @@
+.block {
+    background-image: url('/fon.jfif');
+    background-size: cover;
+
+    position: relative;
+
+    height: 700px;
+    border-radius: 32px;
+    margin: 0 32px;
+}
+
+
+
+.text {
+    position: absolute;
+    padding: 16px;
+    border-radius: 8px;
+
+    background-color: rgba(240, 248, 255, 0.5);
+
+    left: 24px;
+    bottom: 24px;
+}
