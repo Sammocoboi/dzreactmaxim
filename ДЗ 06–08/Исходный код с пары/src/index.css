@@ -1,31 +1,37 @@
 * {
-    padding: 0;
-    margin: 0;
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    padding-top: 16px;
+    color: #19241d;
+    background-color: #f5f8f4;
+    font-family: system-ui, sans-serif;
+    line-height: 1.5;
 }
 
 button {
-    cursor: pointer;
     border: none;
+    font: inherit;
+    cursor: pointer;
 }
 
 button:disabled {
-    cursor: no-drop;
+    cursor: not-allowed;
 }
 
-
-
-.flex {
-    display: flex;
+:focus-visible {
+    outline: 2px solid #286143;
+    outline-offset: 3px;
 }
-
-.gap-4 {
-    gap: 16px;
-}
-
-
 
 .content {
-    margin: 0 auto;
-    max-width: 1000px;
+    width: min(calc(100% - 32px), 1000px);
+    margin-inline: auto;
+}
+
+.page {
+    margin-block: 20px 40px;
 }

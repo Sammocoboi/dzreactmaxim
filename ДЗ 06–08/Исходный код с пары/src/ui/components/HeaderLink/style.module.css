@@ -1,33 +1,10 @@
 .component {
-    position: relative;
+    color: #19241d;
     text-decoration: none;
-    transition: all ease-in 0.3s;
+}
 
-    color: black;
-
-
-
-    &::after {
-        content: '';
-        position: absolute;
-        opacity: 0;
-        transition: all ease-in 0.3s;
-
-        height: 2px;
-        width: 100%;
-        bottom: -21px;
-        left: 0;
-
-        background-color: brown;
-    }
-
-
-
-    &:hover {
-        color: brown;
-    }
-
-    &:hover::after {
-        opacity: 100%;
-    }
+.component:hover {
+    color: #255b38;
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
 }

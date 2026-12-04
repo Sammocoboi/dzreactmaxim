@@ -1,38 +1,11 @@
-import { Main } from "../../blocks/Main";
-import { Button } from "../../components/Button";
+import { FirstDay } from '../../blocks/FirstDay'
+import { Main } from '../../blocks/Main'
 
-
-
-
-
-/**
- * Главная страница
- */
-export const MainPage: React.FC = () => {
+export function MainPage() {
     return (
-        <main>
-            <Button
-                label='Тестовый текст'
-                size='large'
-            />
-            <Button
-                label='Тестовый текст'
-                size='large'
-                disabled
-            />
-
-            <Button
-                label='Тестовый текст'
-                mode='secondary'
-            />
-
-            <Button
-                label='Тестовый текст'
-                mode='secondary'
-                size='small'
-            />
-
+        <main className="content page">
             <Main />
+            <FirstDay />
         </main>
-    );
+    )
 }

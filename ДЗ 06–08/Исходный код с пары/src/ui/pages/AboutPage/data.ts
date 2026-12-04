@@ -1,20 +1,10 @@
-import type { TabData } from "./types";
-
-
-
-
+import { ContactsTab } from './tabs/ContactsTab'
+import { HistoryTab } from './tabs/HistoryTab'
+import { InfoTab } from './tabs/InfoTab'
+import type { TabData } from './types'
 
 export const tabs: TabData[] = [
-    {
-        lable: 'Информация',
-        type: 'info',
-    },
-    {
-        lable: 'История',
-        type: 'history',
-    },
-    {
-        lable: 'Контакты',
-        type: 'contacts',
-    },
-];
+    { type: 'info', label: 'Информация', Panel: InfoTab },
+    { type: 'history', label: 'История', Panel: HistoryTab },
+    { type: 'contacts', label: 'Контакты', Panel: ContactsTab },
+]

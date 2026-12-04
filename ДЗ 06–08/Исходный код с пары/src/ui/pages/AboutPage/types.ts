@@ -1,14 +1,9 @@
-export type Tabs = 
-    | 'contacts'
-    | 'history'
-    | 'info'
-    ;
+import type { ComponentType } from 'react'
 
-
-
-
+export type Tabs = 'info' | 'history' | 'contacts'
 
 export type TabData = {
-    lable: string;
-    type: Tabs;
+    type: Tabs
+    label: string
+    Panel: ComponentType
 }

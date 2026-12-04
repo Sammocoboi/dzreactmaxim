@@ -1,23 +1,25 @@
 .block {
-    background-image: url('/fon.jfif');
-    background-size: cover;
-
-    position: relative;
-
-    height: 700px;
-    border-radius: 32px;
-    margin: 0 32px;
+    display: flex;
+    align-items: flex-end;
+    min-height: clamp(320px, 55vw, 540px);
+    padding: clamp(16px, 4vw, 32px);
+    border-radius: 24px;
+    background: #294334 url('/fon.jfif') center / cover;
 }
 
-
-
 .text {
-    position: absolute;
-    padding: 16px;
-    border-radius: 8px;
+    max-width: 42rem;
+    padding: clamp(16px, 3vw, 24px);
+    border-radius: 16px;
+    background-color: #f4fbf2;
+}
 
-    background-color: rgba(240, 248, 255, 0.5);
+.text h1 {
+    font-size: clamp(1.55rem, 3.6vw, 2.6rem);
+    line-height: 1.12;
+}
 
-    left: 24px;
-    bottom: 24px;
+.text p {
+    margin-top: 0.5rem;
+    color: #3b5647;
 }

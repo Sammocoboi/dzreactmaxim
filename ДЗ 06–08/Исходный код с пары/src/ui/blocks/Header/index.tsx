@@ -1,35 +1,16 @@
-import classNames from 'classnames';
+import classNames from 'classnames'
+import { HeaderLink } from '../../components/HeaderLink'
 import style from './style.module.css'
-import { HeaderLink } from '../../components/HeaderLink';
 
-
-
-
-/**
- * Шапка сайта
- */
-export const Header: React.FC = () => {
+export function Header() {
     return (
-        <header className={classNames(
-            'flex content',
-            style.header,
-        )}>
-            <img 
-                alt="Описание"
-                className={style.logo}
-                src="/logo.png"
-            />
+        <header className={classNames('content', style.header)}>
+            <img alt="Minecraft" className={style.logo} src="/logo.png" />
 
-            <nav className='flex gap-4'>
-                <HeaderLink 
-                    href='/'
-                    text='Главная страница'
-                />
-                <HeaderLink 
-                    href='/about'
-                    text='О нас'
-                />
+            <nav className={style.navigation} aria-label="Главное меню">
+                <HeaderLink href="/" text="Главная страница" />
+                <HeaderLink href="/about" text="О нас" />
             </nav>
         </header>
-    );
+    )
 }
